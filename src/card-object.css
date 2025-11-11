@@ -1,0 +1,20 @@
+@import "tailwindcss";
+ @plugin "daisyui" {
+  themes: dark --default, light  --prefersdark;
+ }
+
+ .slick-prev:before,
+.slick-next:before {
+  color: #ececec; /* bleu foncé */
+  font-size: 22px;
+}
+
+.slick-dots li button:before {
+  color: #8b90c2;
+  opacity: 0.6;
+}
+
+.slick-dots li.slick-active button:before {
+  color: #ececec;
+  opacity: 1;
+}
